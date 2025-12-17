@@ -1,34 +1,33 @@
 # FastAPI and server
-fastapi==0.109.0
-uvicorn[standard]==0.27.0
-python-multipart==0.0.9
+fastapi
+uvicorn[standard]
+python-multipart
 
-# ML libraries
-scikit-learn==1.4.0
-xgboost==2.0.3
-pandas==2.2.0
-numpy==1.26.3
-joblib==1.3.2
+# ML libraries (no version pins for compatibility)
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
 
 # Feature extraction
-tldextract==5.1.1
-requests==2.31.0
-beautifulsoup4==4.12.3
-urllib3==2.1.0
+tldextract
+requests
+beautifulsoup4
 
 # Firebase
-firebase-admin==6.4.0
+firebase-admin
 
 # Authentication
-python-jose[cryptography]==3.3.0
-passlib[bcrypt]==1.7.4
-bcrypt==4.1.2
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
 
 # Utilities
-python-dotenv==1.0.0
-pydantic==2.5.3
-pydantic-settings==2.1.0
-email-validator==2.1.0
+python-dotenv
+pydantic
+pydantic-settings
+email-validator
 
 # PDF/CSV export
-reportlab==4.0.8
+reportlab
